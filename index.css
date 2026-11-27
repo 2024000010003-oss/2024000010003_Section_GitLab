@@ -1,2 +1,15 @@
+body {
+  background-color: #f4f4f9;
+  font-family: Arial, sans-serif;
+}
 
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  color: purple;
+}
 p { color: #555555; line-height: 1.5; }
